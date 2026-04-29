@@ -1,3 +1,6 @@
+![GitHub](https://img.shields.io/github/license/leeydev/python-ml-model)
+![Version](https://img.shields.io/github/package-json/v/leeydev/python-ml-model)
+
 # python-ml-model
 
 Professional ML Model Service built with Python.
